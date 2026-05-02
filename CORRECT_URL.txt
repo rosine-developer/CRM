@@ -1,0 +1,73 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║                  ❌ WRONG URL - DON'T USE THIS              ║
+║                                                              ║
+║              http://localhost:8080/CRM/login                 ║
+║                                                              ║
+║              This gives 404 Error!                           ║
+║              (It's a servlet endpoint, not a page)           ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║                  ✅ CORRECT URL - USE THIS                  ║
+║                                                              ║
+║              http://localhost:8080/CRM/                      ║
+║                                          ↑                   ║
+║                          Don't forget this slash!            ║
+║                                                              ║
+║              This shows the login page!                      ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║              ✅ ALTERNATIVE CORRECT URL                     ║
+║                                                              ║
+║              http://localhost:8080/CRM/login.jsp             ║
+║                                              ↑↑↑↑            ║
+║                                  Note the .jsp extension     ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════
+                    QUICK INSTRUCTIONS
+═══════════════════════════════════════════════════════════════
+
+1. Open your web browser (Chrome, Firefox, Edge)
+
+2. Copy and paste this URL:
+   
+   http://localhost:8080/CRM/
+
+3. Press Enter
+
+4. You should see the login page with:
+   - Purple gradient background
+   - "RP Kigali College" heading
+   - Username and Password fields
+
+5. Login with:
+   Username: admin
+   Password: admin123
+
+
+═══════════════════════════════════════════════════════════════
+                    WHY THE ERROR?
+═══════════════════════════════════════════════════════════════
+
+/CRM/login      → Servlet (handles form submission)
+                  Only accepts POST requests
+                  Browser uses GET → 404 Error!
+
+/CRM/           → Directory (shows login.jsp)
+                  Works with GET requests
+                  ✅ This is what you need!
+
+/CRM/login.jsp  → JSP page (login form)
+                  Also works with GET requests
+                  ✅ This also works!
